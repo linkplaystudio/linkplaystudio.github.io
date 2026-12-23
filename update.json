@@ -1,0 +1,6 @@
+{
+  "versionCode": 17,
+  "versionName": "0.8.6",
+  "notes": "보다가 인터넷이 끊겨도 돌아오면 보던 자리부터 이어서 재생돼요\n인터넷이나 사이트에 연결되지 않으면 바로 알려 줘요\n안 고른 자막이 뜨지 않고, 자막 이름이 한글로 나와요\n유튜브 채널을 검색하면 그 채널 영상만 나와요\n새 사이트에서 소개·장르 카드가 작품처럼 섞이지 않아요\n영상 옆의 관련 작품 목록 때문에 재생이 안 되던 사이트를 고쳤어요\n펼친 화면에서 큰 그림이 잘리거나 흐리게 늘어나지 않아요\n이어 보기, 작은 플레이어, 다시 켤 때 보던 화면으로 돌아가기를 다듬었어요",
+  "apk": "https://raw.githubusercontent.com/linkplaystudio/linkplaystudio.github.io/8d0046723391d70acd7166eea18239d46be7fdd5/linkplay.apk"
+}
