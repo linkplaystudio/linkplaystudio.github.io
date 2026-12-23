@@ -1,0 +1,6 @@
+{
+  "versionCode": 2,
+  "versionName": "0.2",
+  "notes": "이제 앱 안에서 바로 업데이트돼요\n새 버전이 나오면 첫 화면 위쪽에 단추로 알려 줘요\n밝은 영상에서도 안내 글이 잘 읽혀요",
+  "apk": "https://raw.githubusercontent.com/linkplaystudio/linkplaystudio.github.io/b9a7ae8aaee800d2b0503edfe42c224754ee82e6/tv.apk"
+}
