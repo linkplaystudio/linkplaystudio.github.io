@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "0.2",
-  "notes": "이제 앱 안에서 바로 업데이트돼요\n새 버전이 나오면 첫 화면 위쪽에 단추로 알려 줘요\n밝은 영상에서도 안내 글이 잘 읽혀요",
-  "apk": "https://raw.githubusercontent.com/linkplaystudio/linkplaystudio.github.io/b9a7ae8aaee800d2b0503edfe42c224754ee82e6/tv.apk"
+  "versionCode": 3,
+  "versionName": "0.3",
+  "notes": "첫 화면과 플레이어를 새로 단장했어요\n검색이 편해졌어요: 추천 검색어, 사이트별 검색, 바로 재생되는 유튜브 영상\n마이크로 말해서 찾을 수 있어요\n다음 회차가 자동으로 이어져요\n시청·방문·검색 기록을 지울 수 있어요",
+  "apk": "https://raw.githubusercontent.com/linkplaystudio/linkplaystudio.github.io/386d03cfb2af45972d219aa6f2621b181b576c7c/tv.apk"
 }
