@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "0.3",
-  "notes": "첫 화면과 플레이어를 새로 단장했어요\n검색이 편해졌어요: 추천 검색어, 사이트별 검색, 바로 재생되는 유튜브 영상\n마이크로 말해서 찾을 수 있어요\n다음 회차가 자동으로 이어져요\n시청·방문·검색 기록을 지울 수 있어요",
-  "apk": "https://raw.githubusercontent.com/linkplaystudio/linkplaystudio.github.io/386d03cfb2af45972d219aa6f2621b181b576c7c/tv.apk"
+  "versionCode": 4,
+  "versionName": "0.4",
+  "notes": "사이트를 열 때 로고 로딩 화면이 나오고 덜 끊겨요\n배너와 따라다니는 광고를 더 많이 숨겨요\n플레이어: 좌우로 볼 곳을 고르고 확인을 누르면 옮겨 가요. 화질·속도·자막 설정 판이 생겼어요\n사이트 안에서 앱 글자판으로 검색하고, 즐겨찾기 순서를 쉽게 바꿔요",
+  "apk": "https://raw.githubusercontent.com/linkplaystudio/linkplaystudio.github.io/3f374910493e4b879707251137805f73b48688a4/tv.apk"
 }
