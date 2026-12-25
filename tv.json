@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "0.5",
-  "notes": "자막을 켜면 영상이 멈추던 문제를 고쳤어요. 자막 위치도 고를 수 있어요\n다 본 작품은 첫 화면에 다음 회차가 바로 나와요\nTV 화면에 맞는 화질로 틀고, 영상이 끊기면 화질을 낮춰 이어 가요\n첫 화면과 사이트를 열 때 덜 끊기게 했어요",
-  "apk": "https://raw.githubusercontent.com/linkplaystudio/linkplaystudio.github.io/5d3c9a6ed63bdfe32fcf64efd62507b7505dbc89/tv.apk"
+  "versionCode": 6,
+  "versionName": "0.6",
+  "notes": "검색 결과에 유튜브와 즐겨찾기 사이트가 한 줄씩 나와요\n느린 셋톱박스를 위한 빠른 모드가 생겼어요 (설정)\n설정의 '속도 확인'에서 어디가 느린지 볼 수 있어요\n넘어가는 큰 그림과 카드에서 리모컨이 엉뚱한 곳으로 가던 것을 고쳤어요",
+  "apk": "https://raw.githubusercontent.com/linkplaystudio/linkplaystudio.github.io/2327e49a0f01cb103bb033050f2f69e3dca215de/tv.apk"
 }
