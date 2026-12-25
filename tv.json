@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "0.8",
-  "notes": "폰을 리모컨으로 쓸 수 있어요. 검색 화면이나 설정의 QR을 폰으로 찍으면 글자 치기, 링크 보내기, 방향키, 터치패드가 돼요\n플레이어의 별 단추로 나중에 볼 영상을 담고, 작품·채널 페이지도 즐겨찾기에 담아요\n기록을 날짜별로 보여 줘요(30일)\n페이지에 줄줄이 놓인 띠 광고를 더 많이 지워요",
-  "apk": "https://raw.githubusercontent.com/linkplaystudio/linkplaystudio.github.io/94b417ea299e1cd76d5588a4dc1a7ab8ef7958df/tv.apk"
+  "versionCode": 9,
+  "versionName": "0.9",
+  "notes": "재생을 누르면 열리던 광고를 막고, 화면을 덮는 창을 저절로 닫아요\nKBS 다시보기가 고르면 바로 재생되고, 3부에서 4부처럼 '부'로 나뉜 방송도 이어서 볼 수 있어요\n유튜브 채널의 생방송 주소도 플레이어로 열리고, SOOP처럼 시작하자마자 멈칫하던 생방송을 고쳤어요",
+  "apk": "https://raw.githubusercontent.com/linkplaystudio/linkplaystudio.github.io/32824ef0203648d034183caa9086e37d9861317c/tv.apk"
 }
